@@ -8,7 +8,7 @@ One team takes your project from the first idea to launch, then keeps it running
 
 [Website](https://slashdev.io) · [Our work](https://slashdev.io/our-portfolio) · [How we work](https://slashdev.io/how-we-work) · [Clutch reviews](https://clutch.co/profile/slashdev) · **[Book a call](https://slashdev.io/book)**
 
-**On this page:** [Healthcare and HIPAA](#hipaa-compliant-healthcare-software) · [Custom CRMs](#custom-crms) · [AI agents](#ai-agents) · [Mobile apps](#mobile-apps) · [Custom software](#custom-software-and-web-platforms) · [AI marketing](#ai-marketing-engineering) · [Security](#security) · [Case studies](#case-studies) · [Client videos](#what-clients-say) · [How we work](#how-we-work) · [Questions](#common-questions)
+**On this page:** [Healthcare and HIPAA](#hipaa-compliant-healthcare-software) · [Custom CRMs](#custom-crms) · [AI agents](#ai-agents) · [Mobile apps](#mobile-apps) · [Custom software](#custom-software-and-web-platforms) · [AI marketing](#ai-marketing-engineering) · [Security](#security) · [Free guides](#free-guides-and-tools) · [Case studies](#case-studies) · [Client videos](#what-clients-say) · [How we work](#how-we-work) · [Questions](#common-questions)
 
 ---
 
@@ -158,6 +158,51 @@ Your ad accounts, CRM, data and code stay in your name.
 - **Ongoing reviews.** Changes to sign-in, permissions, payments and deployment get checked before they go live.
 
 **Go deeper:** [Security services](https://slashdev.io/security-services)
+
+---
+
+## Free guides and tools
+
+**Free to use, change and share, with credit to Slashdev.** Each guide answers one practical question, and most come with code you can run on made-up data.
+
+### Healthcare
+
+| Question | Guide |
+|---|---|
+| Which AI and cloud companies offer a BAA? | [HIPAA AI and BAA matrix](https://github.com/slashdevhq/hipaa-ai-baa-matrix) |
+| Which EHR and dental systems have an API, and how do you get your data out? | [EHR data access directory](https://github.com/slashdevhq/ehr-data-access-directory) |
+| How do you get data out of eClinicalWorks? | [eClinicalWorks data guide](https://github.com/slashdevhq/eclinicalworks-data-guide) |
+| Does our code leak patient data? | [Claude Code skills for HIPAA](https://github.com/slashdevhq/healthcare-claude-skills) |
+| How do we get one report from practices that count things differently? | [Multi-location practice reporting](https://github.com/slashdevhq/multi-location-practice-reporting) |
+
+### CRM, sales and marketing
+
+| Question | Guide |
+|---|---|
+| Should we build, extend or buy a CRM? | [Custom CRM blueprint](https://github.com/slashdevhq/custom-crm-blueprint) |
+| How do we move from Salesforce to our own database? | [Salesforce to PostgreSQL migration](https://github.com/slashdevhq/salesforce-to-postgres-migration) |
+| Will our two-way CRM sync create duplicates or lose data? | [CRM integration test kit](https://github.com/slashdevhq/crm-integration-test-kit) |
+| Which ads bring in revenue? | [Ad spend to revenue](https://github.com/slashdevhq/ad-spend-to-revenue) |
+| Does our AI lead scoring reject good leads? | [AI lead qualification kit](https://github.com/slashdevhq/ai-lead-qualification-kit) |
+
+### AI agents and company AI
+
+| Question | Guide |
+|---|---|
+| Is our AI agent ready to talk to customers? | [AI agent launch kit](https://github.com/slashdevhq/ai-agent-launch-kit) |
+| Can our AI assistant show people files they shouldn't see? | [AI assistant permissions test](https://github.com/slashdevhq/ai-assistant-permissions-test) |
+| What should a Director of AI do in the first 90 days? | [Director of AI 90-day plan](https://github.com/slashdevhq/director-of-ai-90-day-plan) |
+
+### Software, security and finance
+
+| Question | Guide |
+|---|---|
+| Is our AI-built app safe to launch? | [AI-built app security audit](https://github.com/slashdevhq/ai-built-app-security-audit) |
+| We're changing developers. What do we need to get? | [Software project handover audit](https://github.com/slashdevhq/software-project-handover-audit) |
+| How does a field app keep working without a signal? | [Offline sync for field apps](https://github.com/slashdevhq/offline-sync-for-field-apps) |
+| How do we combine the numbers of several companies we own? | [Private equity portfolio reporting](https://github.com/slashdevhq/private-equity-portfolio-reporting) |
+
+Found a mistake? Open an issue in that guide and tell us.
 
 ---
 
