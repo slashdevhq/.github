@@ -191,6 +191,8 @@ Your ad accounts, CRM, data and code stay in your name.
 |---|---|
 | Is our AI agent ready to talk to customers? | [AI agent launch kit](https://github.com/slashdevhq/ai-agent-launch-kit) |
 | Can our AI assistant show people files they shouldn't see? | [AI assistant permissions test](https://github.com/slashdevhq/ai-assistant-permissions-test) |
+| An AI agent helps with invoices. Who approved what? | [AI agent audit trail](https://github.com/slashdevhq/ai-agent-audit-trail) |
+| Can AI take in insurance claims without making coverage decisions? | [Insurance claims intake with AI](https://github.com/slashdevhq/insurance-claims-intake-ai) |
 | What should a Director of AI do in the first 90 days? | [Director of AI 90-day plan](https://github.com/slashdevhq/director-of-ai-90-day-plan) |
 
 ### Software, security and finance
@@ -198,6 +200,7 @@ Your ad accounts, CRM, data and code stay in your name.
 | Question | Guide |
 |---|---|
 | Is our AI-built app safe to launch? | [AI-built app security audit](https://github.com/slashdevhq/ai-built-app-security-audit) |
+| How do we answer a big customer's security questionnaire honestly? | [Startup security review kit](https://github.com/slashdevhq/startup-security-review-kit) |
 | We're changing developers. What do we need to get? | [Software project handover audit](https://github.com/slashdevhq/software-project-handover-audit) |
 | How does a field app keep working without a signal? | [Offline sync for field apps](https://github.com/slashdevhq/offline-sync-for-field-apps) |
 | How do we combine the numbers of several companies we own? | [Private equity portfolio reporting](https://github.com/slashdevhq/private-equity-portfolio-reporting) |
