@@ -199,6 +199,7 @@ Your ad accounts, CRM, data and code stay in your name.
 
 | Question | Guide |
 |---|---|
+| Is my business secure, and what do I fix first? | [AI security audit for founders](https://github.com/slashdevhq/ai-security-audit-for-founders) |
 | Is our AI-built app safe to launch? | [AI-built app security audit](https://github.com/slashdevhq/ai-built-app-security-audit) |
 | How do we answer a big customer's security questionnaire honestly? | [Startup security review kit](https://github.com/slashdevhq/startup-security-review-kit) |
 | We're changing developers. What do we need to get? | [Software project handover audit](https://github.com/slashdevhq/software-project-handover-audit) |
